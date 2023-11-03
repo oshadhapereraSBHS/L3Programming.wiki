@@ -49,9 +49,10 @@ This is at an intial stage of testing. At the moment, only the catalogue page is
 
 # Relevant Implications
 
-### Functionality
-
 ### Aesthetics
+Aethetics refers to the look and feel of the SBHS Museum catalogue. Attention was given to creating a good level of aesthetics in the websites, since improved aesthetics will lead to better user experience, which often leads to retanining exisitng users, gaining new users and increasing the frequency of use. To improve aesthetics of this, Nielsen's heuristics and CRAP principles were considered. Considering the need for maintaining consistency and standard, the navigation bar was deisgned to be on the top of every pge, with the navigation links positioned below the logo. The catalogue page iteslef follows a layout of having the search bar at the top, filters on left and search results on right. This layout is maintained consistently across the programme, and is accepted standard used in industry. The search results are shown in grid layout, and clicking on each item displays an overlay with fullscreen images and item details, further adhering to industry standards. Predictive text was given for search bar, considering recognition over recall, that allows users to search for items more efficiently. Contrast was considered when choosing the colour palette of white and grey for the background (these two colours themselves create contrast, and both create good contrast againt elements placed on them with lighter backgrounds against darker text and images) and when choosing the fonts of Tiemann and Montserrat (one a older looking serif font and the other a more modern sans-serif). Proximity was considered when grouping elements together, such as search results being located close together in catalogue and item details being close together on fullscreen overlays, as well as headings being positioned close to content under it to show their connection. Alignment was considered when positioning navigation links with even space, positining logo in line with navigation links, as well as when aligning page content within margins and aligning search results together in a visually appealing way. All these factors add up to improve the aesthetics of the museum catalogue and therefore creates a better user experience when using this programme.
+
+### Functionality
 
 ### Future proofing
 
