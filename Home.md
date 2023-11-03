@@ -5,80 +5,71 @@
 2. A shopping cart for SBHS chess club’s merchandise. 
 3. A multiplayer space-invaders type game 
 
-**Choice **
+**Choice**
 I have decided not to progress with Idea 3 as this was a repetitive theme with many DTC students opting to build their own version of Space Invaders. I have also eliminated Idea 2 because there is no immediate need for this, as there are no fundraising events planned for the chess club in the near future, nor is there a plan to start selling merchandise – with the current culture of the school, any fundraising activities are also likely to be more successful when held in-person rather than online. When compared with Ideas 2 and 3, there is a more immediate need and purpose for Idea 1 (building a catalogue for the SBHS museum). This is because there is an ongoing project to build a website for the SBHS museum, and a catalogue will be a useful resource to improve the accessibility of museum items by providing a platform to view and learn about them digitally. 
 
-**Target audience **
+**Target audience**
 The catalogue is intended to be used by anyone who is going to use the SBHS museum website. This is going to mainly involve current SBHS students, old boys and teachers, as these groups have the most interest in SBHS history. Stakeholders for this would involve the Museum Archivist and the SBHS Old Boys’ Association. 
 
-**Concept Testing **
+**Concept Testing**
 I carried out a concept testing activity with a group of end users to check whether my idea is something that they would actually use and to test the viability of my idea. Feedback to this was positive, with most of the end users showing interest in having a museum catalogue. Examples of comments include that it would make the museum more ‘modern’ and that it would make it easier for students to look at the museum items without having to physically go there. Stakeholders (Mrs Lynley Dear, Mr Ken Bowie and Mr Jim Watson) were particularly enthusiastic as this aligns well with their current digitisation project. 
-Research into catalogues 
+
+**Research into catalogues**
 
 Digital NZ – this is one of the most extensive and well-designed catalogues used in New Zealand. The school librarian also suggested having a look at this website during the concept testing activity. 
 
 Home page + search bar 
-
- 
-
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/74b40d67-0117-4b57-a636-6a0cc0fac859)
 [DigitalNZ - Search 30+ million New Zealand items across 300+ collections in one place. Easy.](https://digitalnz.org/) 
 
- 
-
 Displaying results 
-
- 
-
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/d1336929-52b1-4cc5-b97a-3dc89320a779)
 [| content_partner=Wellington City Council Archives | Records | DigitalNZ](https://digitalnz.org/records?i%5Bcontent_partner%5D=Wellington+City+Council+Archives&text=) 
 
- 
-
 Metadata for each item 
-
- 
-
- 
-
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/1b5238a8-38b0-42de-a3c7-be3f2c623eea)
 [National War Memorial and Carillon | Record | DigitalNZ](https://digitalnz.org/records/50955229/national-war-memorial-and-carillon) 
 
  
-
 Invercargill Public Library – looking at this to get a more local perspective on catalogue design 
 
 Displaying results (not as minimalist as Digital NZ) 
-
- 
-
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/ebe9124d-df3e-40fe-8f51-88aa48af2bd6)
 [Search Results for history (southlib.govt.nz)](http://southlib.govt.nz/client/en_US/ip/search/results?qu=history&te=) 
-
- 
 
 Metadata for each item (can show as both a popup and a webpage) 
-
- 
-
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/7b6176e4-c569-456c-9b79-e13964b9575c)
 [Search Results for history (southlib.govt.nz)](http://southlib.govt.nz/client/en_US/ip/search/results?qu=history&te=) 
-
- 
 
 Auckland Museum – this is one of the most well-developed websites used by a NZ museum 
 
- 
-
 Displaying results 
-
- 
-
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/a7833825-391c-415a-b16f-56cb3a32cb7d)
 [Search - Collections Online - Auckland War Memorial Museum (aucklandmuseum.com)](https://www.aucklandmuseum.com/discover/collections-online/search?dept=Archaeology) 
 
- 
-
 Metadata for items 
-
- 
-
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/18a65b8a-b646-4de0-b6bc-9ac4f3b324fd)
 [scarab - Collections Online - Auckland War Memorial Museum (aucklandmuseum.com)](https://www.aucklandmuseum.com/collections-research/collections/record/am_humanhistory-object-854299?dept=Archaeology&ordinal=0)
  
+**Wireframing**
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/01dc9bbc-6a0c-4be6-ad94-fb213265c422)
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/40479eae-7c00-458b-8c84-edd6fa9f9431)
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/029e95ee-3a7e-4924-b867-edd300e6651f)
+
+**Fonts**
+![image](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/69aa78d6-004a-42c8-867f-e78a82014e86)
+
+Feedback received from end users on which wireframes, fonts and colour palettes they preferred through the Microsoft Form.  
+
+The following factors were considered when choosing a wireframe: 
+- User feedback on [https://forms.office.com/r/Y1RXwPHkAL ](https://forms.office.com/r/Y1RXwPHkAL ) 
+- Minimalist design 
+- Maintaining the same layout in each page of the website 
+- Visual hierarchy  
+
+Wireframe no.1 was selected. This received the most preference from end users, and follows a traditional layout followed on most catalogues so will be easy to navigate for first time users. It also promotes minimalist design with the logo, search bar and results aligned vertically with the filters on the left, and this structure also utilized visual hierarchy in a way that the user will look at the search term and filters before looking at the results.
+
+When choosing fonts and colour palettes, attention was given to creating contrast as this will add to the visual quality and user experience of the website. With fonts, I wanted to integrate a serif font to connect to the school logo and to show that the museum contains ‘old things.’ To contrast with this, I wanted an easy-to-read font that will also imply a modern feeling – so the website will also have a modern look to it. User feedback through the Microsoft Forms survey was also considered, and my chosen font combination and colour palette received the highest percentage of votes from the users.  
 
 # Testing
 
@@ -163,7 +154,7 @@ Coblis Colour Blind Simulator checking
 ![contrast 2](https://github.com/oshadhapereraSBHS/L3Programming/assets/80649645/1e5a6082-0f1e-4c19-8099-3aa7265e93fb)
 
 ### Future proofing
-Future proofing means anticipating future developments and making sure the website caters for them. To make it easier for future developments, HTML/CSS and JavaScript code was used, with plenty of commenting to make it easier for future developers to understand, modify and add to the existing code. Standards for each programming languages were followed, such as syntaxes for defining functions, methods and objects, and naming conventions for constant and variables. An anticipated future development is the addition of new items to the catalogue as more items are digitised. A seperate .js file contains al item data as objects, and these are easy to modify and add to when this need arises. Modifying these objects on metadata.js will update the code on all other js files since all items are used in an array. Grid layout was also used to make the UI more organised and cleaner. This also makes it easier for future addition to be added in places where they are intended to be added. Project management tools in GitHub, namely [commits](https://github.com/oshadhapereraSBHS/L3Programming), [issues](https://github.com/oshadhapereraSBHS/L3Programming/issues?q=is%3Aissue+is%3Aclosed) and [project planning board](https://github.com/users/oshadhapereraSBHS/projects/2) were used to break down the large project into smaller workable parts, maintain online backups of work, work on different parts of the catalogue using branches, work on fixing bugs and errors and iterative improvements based on feedback and testing and for collaborators, stakeholders and future developers to see the progress of work. Lastly, feedback from end users were received during testing to streamline the website towards end user needs and remove all errors, both of which reduces the likelihood of the code needing to be changed in the need future. All of these factors build up to future proofing the catalogue to a good standard.
+Future proofing means anticipating future developments and making sure the website caters for them. To make it easier for future developments, HTML/CSS and JavaScript code was used, with plenty of commenting to make it easier for future developers to understand, modify and add to the existing code. Standards for each programming languages were followed, such as syntaxes for defining functions, methods and objects, and naming conventions for constant and variables. An anticipated future development is the addition of new items to the catalogue as more items are digitised. A seperate .js file contains al item data as objects, and these are easy to modify and add to when this need arises. Modifying these objects on metadata.js will update the code on all other js files since all items are used in an array. Grid layout was also used to make the UI more organised and cleaner. This also makes it easier for future addition to be added in places where they are intended to be added. Project management tools in GitHub, namely [commits](https://github.com/oshadhapereraSBHS/L3Programming), [issues](https://github.com/oshadhapereraSBHS/L3Programming/issues?q=is%3Aissue+is%3Aclosed) and [project planning board](https://github.com/users/oshadhapereraSBHS/projects/2) were used to break down the large project into smaller workable parts, maintain online backups of work, work on different parts of the catalogue using branches, work on fixing bugs and errors and iterative improvements based on feedback and testing and for collaborators, stakeholders and future developers to see the progress of work. Lastly, feedback from end users and stakeholders were received before designing the catalogue (as a concept testing activity) and during the develpoment (through surveys and end user testing activities) to streamline the website towards end user needs and remove all errors, both of which reduces the likelihood of the code needing to be changed in the need future. All of these factors build up to future proofing the catalogue to a good standard.
 
 ### Areas for future development
 There are areas for future development in respect to the museum catalogue. The catalogue is expected to be expanded when the museum digitises more items, and rather than having objects storing item metadata, a database can be connected to website using SQL. Futuremore, more functionality to the items can be added, such as reserving items for viewing, which will need to be didcussed with the museum archivist before implementing. A booking system to visit the museum will also be an ideal additon since currently, this needs to be done using the contact form and choosing the correct topic from the dropdown menu. Going further from there, the contact form can be connected to an email address using an SMTP server to send email to the museum email address upon being submitted - this option was explored at first and decided was not the main focus of the project, and this also needed signing up to an SMTP server and learning PHP code, therefore was left as a future development area. Futuremore, more images can be added for each item so the users can look at a few different images looking at the item from different perspectives, and potentially addding a video or 3D image for each item as well, which would improve the interactive aspects of the catalogue.
