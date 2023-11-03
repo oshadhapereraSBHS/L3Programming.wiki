@@ -1,4 +1,4 @@
-# Intiial Research
+# Initial Research
 
 **Ideas**
 1. A platform for the SBHS museum that allows end users to view information about items. 
