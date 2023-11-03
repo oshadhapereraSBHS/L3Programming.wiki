@@ -1,3 +1,85 @@
+# Intiial Research
+
+**Ideas **
+1. A platform for the SBHS museum that allows end users to view information about items. 
+2. A shopping cart for SBHS chess club’s merchandise. 
+3. A multiplayer space-invaders type game 
+
+**Choice **
+I have decided not to progress with Idea 3 as this was a repetitive theme with many DTC students opting to build their own version of Space Invaders. I have also eliminated Idea 2 because there is no immediate need for this, as there are no fundraising events planned for the chess club in the near future, nor is there a plan to start selling merchandise – with the current culture of the school, any fundraising activities are also likely to be more successful when held in-person rather than online. When compared with Ideas 2 and 3, there is a more immediate need and purpose for Idea 1 (building a catalogue for the SBHS museum). This is because there is an ongoing project to build a website for the SBHS museum, and a catalogue will be a useful resource to improve the accessibility of museum items by providing a platform to view and learn about them digitally. 
+
+**Target audience **
+The catalogue is intended to be used by anyone who is going to use the SBHS museum website. This is going to mainly involve current SBHS students, old boys and teachers, as these groups have the most interest in SBHS history. Stakeholders for this would involve the Museum Archivist and the SBHS Old Boys’ Association. 
+
+**Concept Testing **
+I carried out a concept testing activity with a group of end users to check whether my idea is something that they would actually use and to test the viability of my idea. Feedback to this was positive, with most of the end users showing interest in having a museum catalogue. Examples of comments include that it would make the museum more ‘modern’ and that it would make it easier for students to look at the museum items without having to physically go there. Stakeholders (Mrs Lynley Dear, Mr Ken Bowie and Mr Jim Watson) were particularly enthusiastic as this aligns well with their current digitisation project. 
+Research into catalogues 
+
+Digital NZ – this is one of the most extensive and well-designed catalogues used in New Zealand. The school librarian also suggested having a look at this website during the concept testing activity. 
+
+Home page + search bar 
+
+ 
+
+[DigitalNZ - Search 30+ million New Zealand items across 300+ collections in one place. Easy.](https://digitalnz.org/) 
+
+ 
+
+Displaying results 
+
+ 
+
+[| content_partner=Wellington City Council Archives | Records | DigitalNZ](https://digitalnz.org/records?i%5Bcontent_partner%5D=Wellington+City+Council+Archives&text=) 
+
+ 
+
+Metadata for each item 
+
+ 
+
+ 
+
+[National War Memorial and Carillon | Record | DigitalNZ](https://digitalnz.org/records/50955229/national-war-memorial-and-carillon) 
+
+ 
+
+Invercargill Public Library – looking at this to get a more local perspective on catalogue design 
+
+Displaying results (not as minimalist as Digital NZ) 
+
+ 
+
+[Search Results for history (southlib.govt.nz)](http://southlib.govt.nz/client/en_US/ip/search/results?qu=history&te=) 
+
+ 
+
+Metadata for each item (can show as both a popup and a webpage) 
+
+ 
+
+[Search Results for history (southlib.govt.nz)](http://southlib.govt.nz/client/en_US/ip/search/results?qu=history&te=) 
+
+ 
+
+Auckland Museum – this is one of the most well-developed websites used by a NZ museum 
+
+ 
+
+Displaying results 
+
+ 
+
+[Search - Collections Online - Auckland War Memorial Museum (aucklandmuseum.com)](https://www.aucklandmuseum.com/discover/collections-online/search?dept=Archaeology) 
+
+ 
+
+Metadata for items 
+
+ 
+
+[scarab - Collections Online - Auckland War Memorial Museum (aucklandmuseum.com)](https://www.aucklandmuseum.com/collections-research/collections/record/am_humanhistory-object-854299?dept=Archaeology&ordinal=0)
+ 
+
 # Testing
 
 Testing was done when each task were completed in [GitHub planning board](https://github.com/users/oshadhapereraSBHS/projects/2/). Additional testing was done with an end user in three stages, where the user was allowed to navigate through the website - feedback and any errors identified were used to improve the website. Screen recordings and explanations of these are detailed below.
