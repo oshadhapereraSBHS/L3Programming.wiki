@@ -10,8 +10,6 @@ Screen recording of testing
 
 Screen recording of testing
 
-Screen recording of testing
-
 **Changes made**
 
 ### Testing stage 3
